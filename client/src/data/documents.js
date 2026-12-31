@@ -4,7 +4,7 @@ export const documents = [{
         id: 'cv',
         label: 'Download CV',
         hint: 'Curriculum vitae',
-        path: '/documents/CV.pdf',
+        path: '/documents/cv.pdf',
         downloadName: 'Sarwar-Hossen-CV.pdf',
     },
     {
