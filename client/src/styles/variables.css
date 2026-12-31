@@ -1,0 +1,42 @@
+/* Design tokens. Change colours in themes.css, everything else here. */
+:root {
+  /* Brand colours */
+  --color-navy: #080d1b;
+  --color-surface-navy: #111a2e;
+  --color-blue: #2563eb;
+  --color-cyan: #22d3ee;
+  --color-violet: #8b5cf6;
+  --color-violet-deep: #7c3aed;
+  --color-soft-white: #e2e8f0;
+  --gradient-brand: linear-gradient(120deg, var(--color-blue), var(--color-violet-deep));
+
+  /* Typography */
+  --font-body: 'Inter Variable', 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', var(--font-body);
+  --font-mono: ui-monospace, 'Cascadia Code', 'SFMono-Regular', Consolas, monospace;
+  --text-xs: 0.875rem;
+  --text-sm: 1rem;
+  --text-base: clamp(1.0625rem, 1.02rem + 0.2vw, 1.175rem);
+  --text-lg: 1.3125rem;
+  --text-xl: 1.625rem;
+  --text-h2: clamp(2.2rem, 1.5rem + 2.6vw, 3.5rem);
+  --text-hero: clamp(3.1rem, 1.4rem + 6vw, 6.2rem);
+  --text-role: clamp(1.5rem, 1.1rem + 1.4vw, 2.15rem);
+
+  /* Spacing */
+  --space-1: 0.5rem;
+  --space-2: 0.75rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --space-section: clamp(4.5rem, 3rem + 5vw, 7.5rem);
+  --container: 1180px;
+  --nav-height: 72px;
+
+  /* Shape */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+}

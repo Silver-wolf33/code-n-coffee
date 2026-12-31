@@ -1,0 +1,17 @@
+.scroller { overflow-x: auto; padding: 4px 2px var(--space-2); }
+.table { border-spacing: 3px; margin-inline: auto; }
+.table th, .table td { padding: 0; font-weight: 400; }
+.month { position: relative; height: 1.4rem; }
+.month span { position: absolute; left: 0; top: 0; color: var(--muted); font-size: var(--text-xs); }
+.weekday { padding-right: 0.45rem !important; color: var(--muted); font-size: var(--text-xs); text-align: left; line-height: 1; }
+.cell { display: block; width: 12px; height: 12px; border-radius: 3px; background: var(--heat-0); }
+.cell[data-level='1'] { background: var(--heat-1); }
+.cell[data-level='2'] { background: var(--heat-2); }
+.cell[data-level='3'] { background: var(--heat-3); }
+.cell[data-level='4'] { background: var(--heat-4); }
+.table .cell:hover { outline: 2px solid var(--heading); outline-offset: 0; }
+.tooltip { position: fixed; z-index: 60; translate: -50% calc(-100% - 8px); padding: 0.35rem 0.65rem; border-radius: var(--radius-sm); background: var(--heading); color: var(--bg); font-size: var(--text-xs); white-space: nowrap; pointer-events: none; }
+.legend { display: flex; justify-content: flex-end; align-items: center; gap: 4px; color: var(--muted); font-size: var(--text-xs); }
+.legend > span:first-child { margin-right: 4px; }
+.legend > span:last-child { margin-left: 4px; }
+.empty { color: var(--muted); }
