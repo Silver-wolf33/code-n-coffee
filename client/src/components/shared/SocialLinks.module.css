@@ -1,0 +1,13 @@
+.list { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.round, .labelled {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; height: 42px;
+  border: 1px solid var(--border); border-radius: var(--radius-pill); color: var(--heading); text-decoration: none;
+}
+.round { width: 42px; }
+.labelled { padding: 0 1rem; font-size: var(--text-sm); }
+.round, .labelled { transition: background 0.25s, border-color 0.25s, color 0.25s, box-shadow 0.25s; }
+.round:hover, .labelled:hover, .round:focus-visible, .labelled:focus-visible {
+  color: #fff; border-color: transparent;
+  background: linear-gradient(135deg, #1d4ed8, #2563eb) padding-box, linear-gradient(135deg, #67e8f9, #3b82f6, #1e3a8a) border-box;
+  box-shadow: 0 0 16px rgba(37, 99, 235, 0.4);
+}

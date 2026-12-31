@@ -1,0 +1,16 @@
+/* Site-wide responsive and accessibility rules.
+   Component-specific breakpoints live in each component's .module.css file. */
+
+@media (max-width: 560px) {
+  .container { width: calc(100% - 2rem); }
+  .btn-stack { flex-direction: column; align-items: stretch !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,19 @@
+.layout { display: flex; gap: var(--space-4); align-items: flex-start; }
+.card { flex: 1; min-width: 0; padding: clamp(1rem, 3vw, 1.8rem); }
+/* A transformed ancestor would break the fixed tooltip. */
+.layout :global(.card) { transform: none; }
+.total { margin-bottom: var(--space-3); color: var(--muted); }
+.total strong { color: var(--heading); font-family: var(--font-display); font-size: var(--text-xl); }
+.source { margin-top: var(--space-3); color: var(--muted); font-size: var(--text-xs); }
+.profile { display: inline-flex; align-items: center; gap: 0.4rem; margin-top: var(--space-2); font-size: var(--text-sm); font-weight: 600; }
+.message { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: var(--space-2); min-height: 180px; color: var(--muted); text-align: center; }
+.spin { animation: spin 0.8s linear infinite; }
+.years { display: grid; gap: var(--space-1); }
+.years button { min-width: 110px; min-height: 42px; padding: 0.4rem 1rem; border: 1px solid transparent; border-radius: var(--radius-sm); background: transparent; color: var(--muted); font-size: var(--text-sm); font-weight: 600; }
+.years button:hover { border-color: var(--border-strong); color: var(--heading); }
+.years button[aria-pressed='true'] { background: var(--color-blue); color: #fff; }
+@keyframes spin { to { rotate: 360deg; } }
+@media (max-width: 1020px) {
+  .layout { flex-direction: column-reverse; align-items: stretch; }
+  .years { display: flex; flex-wrap: wrap; }
+}

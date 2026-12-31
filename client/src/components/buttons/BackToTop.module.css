@@ -1,0 +1,7 @@
+.button {
+  position: fixed; right: 1.1rem; bottom: 1.1rem; z-index: 40;
+  display: grid; place-items: center; width: 46px; height: 46px;
+  border: 0; border-radius: 50%; background: var(--gradient-brand); color: #fff;
+  box-shadow: var(--shadow);
+}
+.button:hover { transform: translateY(-3px); }
