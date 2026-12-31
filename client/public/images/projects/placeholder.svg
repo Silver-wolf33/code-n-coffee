@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#111A2E"/>
+  <g fill="none" stroke="#3B82F6" stroke-opacity=".5" stroke-width="3">
+    <rect x="160" y="80" width="480" height="340" rx="18"/><path d="M160 135h480"/>
+  </g>
+  <circle cx="192" cy="108" r="7" fill="#22D3EE"/><circle cx="216" cy="108" r="7" fill="#3B82F6"/><circle cx="240" cy="108" r="7" fill="#8B5CF6"/>
+  <text x="400" y="270" fill="#E2E8F0" font-family="system-ui,sans-serif" font-size="30" font-weight="600" text-anchor="middle">Screenshot placeholder</text>
+  <text x="400" y="312" fill="#94A3B8" font-family="system-ui,sans-serif" font-size="21" text-anchor="middle">Real screenshot not added yet</text>
+</svg>

@@ -1,0 +1,46 @@
+/* The bottom padding leaves room for the floating buttons. */
+.page { max-width: 940px; padding: calc(var(--nav-height) + 2rem) 0 calc(var(--space-section) + 4rem); }
+.page h1 { margin: 0.4rem 0 var(--space-1); font-size: clamp(2.2rem, 1.3rem + 3.6vw, 3.8rem); }
+.subtitle { color: var(--accent-text); font-weight: 600; font-size: var(--text-lg); line-height: 1.4; }
+.status { display: inline-flex; margin-top: var(--space-3); align-items: center; gap: 0.5rem; padding: 0.25rem 0.9rem; border: 1px solid var(--border-strong); border-radius: var(--radius-pill); font-size: var(--text-xs); }
+.status span { width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
+.live span { background: var(--success); box-shadow: 0 0 0 4px color-mix(in srgb, var(--success) 22%, transparent); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-4); }
+.liveButton { padding-inline: 2rem; }
+.note { margin-top: var(--space-1); color: var(--muted); font-size: var(--text-xs); }
+
+.blocks { display: grid; gap: var(--space-4); margin-top: var(--space-6); }
+.block { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-3); padding: clamp(1.25rem, 0.6rem + 2.6vw, 2.25rem); border: 1px solid var(--border); border-radius: var(--radius-lg); background: color-mix(in srgb, var(--surface) 62%, transparent); scroll-margin-top: calc(var(--nav-height) + 1rem); }
+.block:focus:not(:focus-visible) { outline: none; }
+.block h2 { font-size: var(--text-xl); }
+.block h2::after { content: ''; display: block; width: 44px; height: 3px; margin-top: 0.6rem; border-radius: 3px; background: var(--gradient-brand); }
+.block ul, .block dl { margin: 0; padding: 0; list-style: none; }
+.statement { color: var(--heading); font-size: var(--text-lg); }
+.block .goals { display: grid; gap: var(--space-2); }
+.goals li { display: flex; gap: var(--space-2); }
+.goals svg { flex: none; margin-top: 0.25em; color: var(--accent-text); }
+
+.block .features { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr)); gap: var(--space-2); }
+.features div { padding: var(--space-3); border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface); }
+.features dt { color: var(--heading); font-weight: 600; line-height: 1.35; }
+.features dd { margin: 0.4rem 0 0; color: var(--muted); font-size: var(--text-sm); }
+
+.group h3 { margin-bottom: var(--space-2); color: var(--muted); font-size: var(--text-sm); }
+.block .techs { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.techs li { display: inline-flex; align-items: center; gap: 0.55rem; max-width: 100%; min-height: 40px; padding: 0.4rem 1rem; border: 1px solid var(--border); border-radius: var(--radius-pill); background: var(--surface); font-size: var(--text-sm); line-height: 1.35; transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s; }
+.techIcon { display: flex; flex: none; color: var(--accent-text); }
+.techs li:hover, .techs li:focus-visible { transform: translateY(-3px); border-color: var(--color-violet); box-shadow: var(--glow); }
+
+.timeline { display: flex; align-items: center; gap: var(--space-4); padding: var(--space-4); }
+.timeline svg { flex: none; color: var(--accent-text); }
+.timeline strong { color: var(--heading); font-family: var(--font-display); font-size: clamp(1.8rem, 1.4rem + 1.6vw, 2.6rem); line-height: 1.2; }
+.timeline p { color: var(--muted); }
+
+.block .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr)); gap: var(--space-3); }
+.cards li { padding: var(--space-4); }
+.cardIcon { display: grid; place-items: center; width: 44px; height: 44px; margin-bottom: var(--space-3); border-radius: var(--radius-sm); background: var(--gradient-brand); color: #fff; }
+.cards h3 { margin-bottom: var(--space-1); font-size: var(--text-base); }
+.cards p { color: var(--muted); font-size: var(--text-sm); }
+.vision { margin: var(--space-3) 0 0; padding: var(--space-4); border: 1px solid color-mix(in srgb, var(--color-violet) 55%, transparent); border-radius: var(--radius-md); box-shadow: var(--glow); text-align: center; }
+.vision figcaption { color: var(--accent-text); font-family: var(--font-mono); font-size: var(--text-sm); }
+.vision blockquote { margin: var(--space-2) 0 0; color: var(--heading); font-family: var(--font-display); font-size: var(--text-lg); line-height: 1.5; }

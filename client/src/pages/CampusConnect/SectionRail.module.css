@@ -1,0 +1,27 @@
+.rail { position: fixed; z-index: 45; right: 0.6rem; top: 50%; translate: 0 -50%; }
+.toggle { display: none; }
+.list { margin: 0; padding: 0.5rem; list-style: none; border: 1px solid transparent; border-radius: var(--radius-md); transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s; }
+.link { display: flex; align-items: center; justify-content: flex-end; color: var(--muted); font-size: var(--text-xs); text-decoration: none; border-radius: 6px; }
+.label { max-width: 0; overflow: hidden; opacity: 0; white-space: nowrap; transition: max-width 0.25s, opacity 0.2s, margin 0.25s; }
+.ticks { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; padding-block: 3px; }
+.ticks i { display: block; width: 12px; height: 2px; border-radius: 2px; background: var(--border-strong); transition: width 0.2s, background-color 0.2s; }
+.ticks i:first-child { width: 16px; background: var(--muted); }
+.link:hover, .link:focus-visible { color: var(--heading); }
+.link:hover .ticks i:first-child { width: 22px; background: var(--heading); }
+.link[aria-current] { color: var(--accent-text); font-weight: 600; }
+.link[aria-current] .ticks i:first-child { width: 24px; background: var(--accent-text); }
+
+/* Expanded: hover or keyboard focus. */
+.list:hover, .list:has(:focus-visible) { background: var(--surface); border-color: var(--border); box-shadow: var(--shadow); }
+.list:hover .label, .list:has(:focus-visible) .label { max-width: 16rem; margin-inline: 0.5rem 0.75rem; opacity: 1; }
+
+/* Small screens and touch devices: a button that opens the list. */
+@media (max-width: 1099px), (hover: none) {
+  .rail { top: auto; translate: none; right: 1.1rem; bottom: calc(1.1rem + 58px + env(safe-area-inset-bottom)); }
+  .toggle { display: grid; place-items: center; width: 46px; height: 46px; margin-left: auto; border: 1px solid var(--border-strong); border-radius: 50%; background: var(--surface); color: var(--heading); box-shadow: var(--shadow); }
+  .list { display: none; position: absolute; right: 0; bottom: calc(100% + 0.5rem); width: max-content; max-width: calc(100vw - 2.2rem); max-height: calc(100dvh - 220px); overflow-y: auto; overscroll-behavior: contain; background: var(--surface); border-color: var(--border); box-shadow: var(--shadow); }
+  .list.open { display: block; }
+  .link { justify-content: space-between; min-height: 44px; padding-inline: 0.5rem; font-size: var(--text-sm); }
+  .list .label { max-width: none; margin: 0 1rem 0 0; opacity: 1; }
+  .ticks i:not(:first-child) { display: none; }
+}

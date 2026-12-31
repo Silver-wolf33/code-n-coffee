@@ -1,0 +1,20 @@
+/* Floats bottom-left, mirroring the back-to-top button on the right. */
+.back {
+  position: fixed; z-index: 40; left: max(1.1rem, env(safe-area-inset-left)); bottom: max(1.1rem, env(safe-area-inset-bottom));
+  display: inline-flex; align-items: center; gap: 0.45rem; min-height: 46px; padding: 0 1.1rem;
+  border: 1px solid var(--border-strong); border-radius: var(--radius-pill);
+  background: var(--surface); color: var(--heading); box-shadow: var(--shadow);
+  font-size: var(--text-sm); font-weight: 600; text-decoration: none;
+  transition: transform 0.2s, border-color 0.2s, background-color 0.2s;
+}
+@supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
+  .back { background: color-mix(in srgb, var(--surface) 72%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+}
+.back:hover { transform: translateY(-2px); border-color: var(--color-violet); }
+.back:focus-visible { border-color: var(--color-violet); }
+.back:active { transform: translateY(0) scale(0.97); }
+/* Phones: an arrow-only circle covers less of the text. The label stays for screen readers. */
+@media (max-width: 560px) {
+  .back:not(.keepLabel) { width: 46px; justify-content: center; padding: 0; }
+  .back:not(.keepLabel) .label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}

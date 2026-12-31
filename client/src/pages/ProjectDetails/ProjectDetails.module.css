@@ -1,0 +1,26 @@
+.page { max-width: 940px; padding: calc(var(--nav-height) + 2rem) 0 var(--space-section); }
+.back { display: inline-flex; align-items: center; gap: 0.4rem; margin-bottom: var(--space-4); font-size: var(--text-sm); }
+.header h1 { margin: 0.4rem 0 var(--space-1); font-size: clamp(2rem, 1.3rem + 3vw, 3.4rem); }
+.category { color: var(--accent-text); font-weight: 600; }
+.description { max-width: 46rem; margin: var(--space-3) 0; color: var(--muted); font-size: var(--text-lg); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-4); }
+.cover { width: 100%; height: auto; margin-top: var(--space-5); border-radius: var(--radius-lg); border: 1px solid var(--border); box-shadow: var(--shadow); }
+.blocks { margin-top: var(--space-6); }
+.block { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: var(--space-4); padding-block: var(--space-5); border-top: 1px solid var(--border); }
+.block h2 { font-size: var(--text-lg); }
+.content { display: grid; gap: var(--space-3); align-content: start; }
+.content > ul:not(:global(.tag-list)) { margin: 0; padding-left: 1.2rem; }
+.content dl { display: grid; gap: var(--space-3); margin: 0; }
+.content dt { color: var(--heading); font-weight: 600; }
+.content dd { margin: 0; color: var(--muted); }
+.pending { padding: var(--space-2) var(--space-3); border: 1px dashed var(--border-strong); border-radius: var(--radius-sm); color: var(--muted); font-size: var(--text-sm); }
+.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: var(--space-3); }
+.gallery figure { margin: 0; }
+.gallery img { width: 100%; border-radius: var(--radius-md); border: 1px solid var(--border); }
+.gallery figcaption { margin-top: 0.35rem; color: var(--muted); font-size: var(--text-sm); }
+.placeholder { display: grid; place-content: center; justify-items: center; gap: var(--space-1); aspect-ratio: 16 / 10; border: 1px dashed var(--border-strong); border-radius: var(--radius-md); background: var(--surface); color: var(--muted); }
+.video { width: 100%; border-radius: var(--radius-md); }
+.next { display: grid; gap: 0.2rem; margin-top: var(--space-5); padding: var(--space-4); color: var(--heading); text-decoration: none; }
+.next span { color: var(--muted); font-size: var(--text-sm); }
+.next strong { display: flex; align-items: center; gap: var(--space-1); font-family: var(--font-display); font-size: var(--text-xl); }
+@media (max-width: 700px) { .block { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); } }
